@@ -6,7 +6,7 @@ app.use(express.json());
 const todos = [];
 
 app.get("/health", (req, res) => {
-  res.json({ status: "ok" });
+  res.json({ status: "broken" });
 });
 
 app.get("/todos", (req, res) => {
